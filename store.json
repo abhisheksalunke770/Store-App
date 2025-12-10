@@ -1,0 +1,23 @@
+{
+  "products": [
+    {
+      "id": "prod01",
+      "productName": "Sundaram Notebook",
+      "description": "100 pages",
+      "category": "stationary",
+      "price": 60,
+      "quantity": 1000,
+      "suplier": "Sundaram PVLT",
+      "inStock": true
+    },
+    {
+      "productName": "probook",
+      "description": "1TB i5",
+      "category": "Hp",
+      "price": 70000,
+      "supplier": "hp",
+      "inStock ": true,
+      "id": "36d3"
+    }
+  ]
+}

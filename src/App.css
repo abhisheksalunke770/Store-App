@@ -1,0 +1,7 @@
+
+.App{
+    background-image: url('./assets/pexels-barbara-batari-2880285-35022731.jpg');
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
